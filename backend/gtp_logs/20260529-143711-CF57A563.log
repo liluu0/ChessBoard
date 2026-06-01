@@ -1,0 +1,51 @@
+2026-05-29 14:37:11+0800: Running with following config:
+allowResignation = true
+analysisIgnorePreRootHistory = false
+chosenMovePrune = 0
+chosenMoveSubtract = 0
+chosenMoveTemperature = 0.25
+chosenMoveTemperatureEarly = 0.70
+chosenMoveTemperatureHalflife = 30
+chosenMoveTemperatureOnlyBelowProb = 1.0
+delayMoveMax = 10.0
+delayMoveScale = 2.0
+dynamicScoreUtilityFactor = 0.5
+humanSLChosenMoveIgnorePass = true
+humanSLChosenMovePiklLambda = 0.08
+humanSLChosenMoveProp = 1.0
+humanSLCpuctExploration = 0.50
+humanSLCpuctPermanent = 2.0
+humanSLOppExploreProbWeightful = 0.0
+humanSLOppExploreProbWeightless = 0.0
+humanSLPlaExploreProbWeightful = 0.0
+humanSLPlaExploreProbWeightless = 0.0
+humanSLProfile = preaz_9d
+humanSLRootExploreProbWeightful = 0.0
+humanSLRootExploreProbWeightless = 0.8
+ignorePreRootHistory = false
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxVisits = 400
+nnCacheSizePowerOfTwo = 20
+nnMutexPoolSizePowerOfTwo = 14
+numSearchThreads = 8
+resignConsecTurns = 10
+resignMinMovesPerBoardArea = 0.40
+resignMinScoreDifference = 20
+resignThreshold = -0.98
+rootNumSymmetriesToSample = 2
+rules = japanese
+staticScoreUtilityFactor = 0.5
+subtreeValueBiasFactor = 0.0
+useLcbForSelection = false
+useNoisePruning = false
+useUncertainty = false
+winLossUtilityFactor = 1.0
+
+2026-05-29 14:37:11+0800: GTP Engine starting...
+2026-05-29 14:37:11+0800: KataGo v1.16.4
+2026-05-29 14:37:11+0800: Using Japanese rules initially, unless GTP/GUI overrides this

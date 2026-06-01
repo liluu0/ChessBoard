@@ -1,0 +1,16 @@
+server:
+  port: ${PORT:8081}
+
+spring:
+  application:
+    name: chessboard-backend
+
+go:
+  ai:
+    enable-kata-go: ${ENABLE_KATAGO:false}
+    kata-go-path: ${KATAGO_PATH:}
+    model-path: ${KATAGO_MODEL_PATH:}
+    human-model-path: ${KATAGO_HUMAN_MODEL_PATH:}
+    config-path: ${KATAGO_CONFIG_PATH:}
+    think-time-ms: ${AI_THINK_TIME_MS:1200}
+    hard-timeout-ms: ${AI_HARD_TIMEOUT_MS:2000}

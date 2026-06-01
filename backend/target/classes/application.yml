@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: chessboard-backend
+
+go:
+  ai:
+    enable-kata-go: true
+    kata-go-path: "D:/project/myself/chessboard/tools/katago/katago.exe"
+    model-path: "D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz"
+    human-model-path: "D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz"
+    config-path: "D:/project/myself/chessboard/tools/katago/gtp_human9d_search_example.cfg"
+    think-time-ms: 2000
+    hard-timeout-ms: 2000

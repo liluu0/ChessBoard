@@ -1,0 +1,317 @@
+2026-06-01 10:02:42+0800: Running with following config:
+allowResignation = true
+analysisIgnorePreRootHistory = false
+chosenMovePrune = 0
+chosenMoveSubtract = 0
+chosenMoveTemperature = 0.25
+chosenMoveTemperatureEarly = 0.70
+chosenMoveTemperatureHalflife = 30
+chosenMoveTemperatureOnlyBelowProb = 1.0
+delayMoveMax = 10.0
+delayMoveScale = 2.0
+dynamicScoreUtilityFactor = 0.5
+humanSLChosenMoveIgnorePass = true
+humanSLChosenMovePiklLambda = 0.08
+humanSLChosenMoveProp = 1.0
+humanSLCpuctExploration = 0.50
+humanSLCpuctPermanent = 2.0
+humanSLOppExploreProbWeightful = 0.0
+humanSLOppExploreProbWeightless = 0.0
+humanSLPlaExploreProbWeightful = 0.0
+humanSLPlaExploreProbWeightless = 0.0
+humanSLProfile = preaz_9d
+humanSLRootExploreProbWeightful = 0.0
+humanSLRootExploreProbWeightless = 0.8
+ignorePreRootHistory = false
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxVisits = 400
+nnCacheSizePowerOfTwo = 20
+nnMutexPoolSizePowerOfTwo = 14
+numSearchThreads = 8
+resignConsecTurns = 10
+resignMinMovesPerBoardArea = 0.40
+resignMinScoreDifference = 20
+resignThreshold = -0.98
+rootNumSymmetriesToSample = 2
+rules = japanese
+staticScoreUtilityFactor = 0.5
+subtreeValueBiasFactor = 0.0
+useLcbForSelection = false
+useNoisePruning = false
+useUncertainty = false
+winLossUtilityFactor = 1.0
+
+2026-06-01 10:02:42+0800: GTP Engine starting...
+2026-06-01 10:02:42+0800: KataGo v1.16.4
+2026-06-01 10:02:42+0800: Using Japanese rules initially, unless GTP/GUI overrides this
+2026-06-01 10:02:42+0800: Using 8 CPU thread(s) for search
+2026-06-01 10:02:42+0800: nnRandSeed0 = 14235887363697780543
+2026-06-01 10:02:42+0800: After dedups: nnModelFile0 = D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz useFP16 auto useNHWC auto
+2026-06-01 10:02:42+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 1: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 1: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 3: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 3: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 4: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 4: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 5: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 5: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 6: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 6: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 0: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 7: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 7: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 0: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 2: Model version 15
+2026-06-01 10:02:43+0800: Eigen (CPU) backend thread 2: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:43+0800: Loaded neural net with nnXLen 19 nnYLen 19
+2026-06-01 10:02:43+0800: nnRandSeed0 = 10004438993103285269
+2026-06-01 10:02:43+0800: After dedups: nnModelFile0 = D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz useFP16 auto useNHWC auto
+2026-06-01 10:02:43+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 0: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 0: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 7: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 2: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 2: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 7: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 3: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 4: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 4: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 3: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 6: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 6: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 1: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 1: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 5: Model version 15
+2026-06-01 10:02:45+0800: Eigen (CPU) backend thread 5: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Loaded human SL net with nnXLen 19 nnYLen 19
+2026-06-01 10:02:45+0800: Initializing board with boardXSize 19 boardYSize 19
+2026-06-01 10:02:45+0800: Loaded config D:/project/myself/chessboard/tools/katago/gtp_human9d_search_example.cfg
+2026-06-01 10:02:45+0800: Loaded model D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz
+2026-06-01 10:02:45+0800: Loaded human SL model D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz
+2026-06-01 10:02:45+0800: Model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: Human SL model name: b18c384nbt-humanv0
+2026-06-01 10:02:45+0800: GTP ready, beginning main protocol loop
+2026-06-01 10:02:45+0800: Controller: boardsize 19
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: komi 7.5
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: clear_board
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: kata-set-param maxVisits 111
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: kata-set-param maxTime 2.00
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b G7
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J9
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b L9
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J10
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b L11
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w K10
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b G12
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J8
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b K14
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J7
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b O12
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J6
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b O5
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J5
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b C7
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J4
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b E10
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J3
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b P3
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w J2
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b O8
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w H10
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b P7
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w G10
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b E4
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w F10
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play b C4
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: play w F11
+2026-06-01 10:02:45+0800: = 
+2026-06-01 10:02:45+0800: Controller: genmove w
+2026-06-01 10:03:00+0800: MoveNum: 0 HASH: 9B9F9B24020ED618B7656FFBE3048846
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . X . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . @ . X . . . . . . X . . . . .
+11 . . . . . O . . . . X . . . . . . . .
+10 . . . . X O O O O O . . . . . . . . .
+ 9 . . . . . . . . O . X . . . . . . . .
+ 8 . . . . . . . . O . . . . X . . . . .
+ 7 . . X . . . X . O . . . . . X . . . .
+ 6 . . . . . . . . O . . . . . . . . . .
+ 5 . . . . . . . . O . . . . X . . . . .
+ 4 . . X . X . . . O . . . . . . . . . .
+ 3 . . . . . . . . O . . . . . X . . . .
+ 2 . . . . . . . . O . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreTERRITORYtaxSEKIsui0komi7.5
+Time taken: 14.906
+Root visits: 2
+New playouts: 9
+NN rows: 25
+NN batches: 25
+NN avg batch size: 1
+PV: Q16
+Tree:
+: T -120.00c W -87.63c S -32.27c (-115.0 L -116.0) N       2  --  Q16
+---White(^)---
+E12 : T -107.21c W -81.93c S -25.28c (-104.4 L -104.9) LCB -607.21c P  2.80% WF   1.0 PSV       0 N       1  --  E12
+Q16 : T -67.07c W -73.92c S   6.85c (-58.6 L -58.9) LCB -2000.00c P  1.50% WF   0.0 PSV       1 N       1  --  Q16
+E11 : T -103.34c W -81.24c S -22.10c (-99.1 L -99.6) LCB -2000.00c P 11.36% WF   0.0 PSV       0 N       1  --  E11
+F12 : T -106.34c W -80.80c S -25.54c (-104.6 L -105.1) LCB -2000.00c P 12.69% WF   0.0 PSV       0 N       1  --  F12
+L10 : T -106.29c W -83.87c S -22.42c (-99.2 L -99.5) LCB -2000.00c P  8.55% WF   0.0 PSV       0 N       1  --  L10
+K11 : T -110.94c W -82.73c S -28.21c (-109.3 L -110.1) LCB -2000.00c P  4.37% WF   0.0 PSV       0 N       1  --  K11
+J1  : T -137.56c W -89.43c S -48.13c (-145.2 L -146.1) LCB -2000.00c P 18.42% WF   0.0 PSV       0 N       1  --  J1
+F9  : T -122.48c W -85.60c S -36.88c (-123.9 L -124.4) LCB -2000.00c P  1.28% WF   0.0 PSV       0 N       1  --  F9
+
+2026-06-01 10:03:00+0800: = E12
+2026-06-01 10:03:12+0800: Controller: boardsize 19
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: komi 7.5
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: clear_board
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: kata-set-param maxVisits 111
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: kata-set-param maxTime 2.00
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b G7
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J9
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b L9
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J10
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b L11
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w K10
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b G12
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J8
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b K14
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J7
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b O12
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J6
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b O5
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J5
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b C7
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J4
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b E10
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J3
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b P3
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w J2
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b O8
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w H10
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b P7
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w G10
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b E4
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w F10
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b C4
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play w F11
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: play b L10
+2026-06-01 10:03:12+0800: = 
+2026-06-01 10:03:12+0800: Controller: genmove w
+2026-06-01 10:03:21+0800: MoveNum: 29 HASH: 4E2C561A1C13D81D5C8957D7BC5E6191
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . X . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . X . . . . . . X . . . . .
+11 . . . . @ O2. . . . X . . . . . . . .
+10 . . . . X O O O O O X3. . . . . . . .
+ 9 . . . . . . . . O . X . . . . . . . .
+ 8 . . . . . . . . O . . . . X . . . . .
+ 7 . . X . . . X . O . . . . . X . . . .
+ 6 . . . . . . . . O . . . . . . . . . .
+ 5 . . . . . . . . O . . . . X . . . . .
+ 4 . . X1. X . . . O . . . . . . . . . .
+ 3 . . . . . . . . O . . . . . X . . . .
+ 2 . . . . . . . . O . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreTERRITORYtaxSEKIsui0komi7.5
+Time taken: 8.704
+Root visits: 1
+New playouts: 5
+NN rows: 21
+NN batches: 19
+NN avg batch size: 1.10526
+PV: E11
+Tree:
+: T -143.22c W -96.62c S -46.59c (-130.6 L -132.2) N       1  --  E11
+---White(^)---
+E11 : T -108.11c W -80.74c S -27.37c (-103.1 L -103.5) LCB -2000.00c P 23.32% WF   0.0 PSV       1 N       1  --  E11
+F12 : T -113.10c W -84.66c S -28.44c (-104.8 L -104.9) LCB -2000.00c P 32.39% WF   0.0 PSV       1 N       1  --  F12
+E12 : T -124.93c W -86.78c S -38.15c (-120.7 L -120.6) LCB -2000.00c P  8.87% WF   0.0 PSV       0 N       1  --  E12
+K11 : T -143.84c W -92.04c S -51.80c (-146.4 L -146.4) LCB -2000.00c P  6.84% WF   0.0 PSV       0 N       1  --  K11
+
+2026-06-01 10:03:21+0800: = E11

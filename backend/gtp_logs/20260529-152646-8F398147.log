@@ -1,0 +1,155 @@
+2026-05-29 15:26:46+0800: Running with following config:
+allowResignation = true
+analysisIgnorePreRootHistory = false
+chosenMovePrune = 0
+chosenMoveSubtract = 0
+chosenMoveTemperature = 0.25
+chosenMoveTemperatureEarly = 0.70
+chosenMoveTemperatureHalflife = 30
+chosenMoveTemperatureOnlyBelowProb = 1.0
+delayMoveMax = 10.0
+delayMoveScale = 2.0
+dynamicScoreUtilityFactor = 0.5
+humanSLChosenMoveIgnorePass = true
+humanSLChosenMovePiklLambda = 0.08
+humanSLChosenMoveProp = 1.0
+humanSLCpuctExploration = 0.50
+humanSLCpuctPermanent = 2.0
+humanSLOppExploreProbWeightful = 0.0
+humanSLOppExploreProbWeightless = 0.0
+humanSLPlaExploreProbWeightful = 0.0
+humanSLPlaExploreProbWeightless = 0.0
+humanSLProfile = preaz_9d
+humanSLRootExploreProbWeightful = 0.0
+humanSLRootExploreProbWeightless = 0.8
+ignorePreRootHistory = false
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxVisits = 400
+nnCacheSizePowerOfTwo = 20
+nnMutexPoolSizePowerOfTwo = 14
+numSearchThreads = 8
+resignConsecTurns = 10
+resignMinMovesPerBoardArea = 0.40
+resignMinScoreDifference = 20
+resignThreshold = -0.98
+rootNumSymmetriesToSample = 2
+rules = japanese
+staticScoreUtilityFactor = 0.5
+subtreeValueBiasFactor = 0.0
+useLcbForSelection = false
+useNoisePruning = false
+useUncertainty = false
+winLossUtilityFactor = 1.0
+
+2026-05-29 15:26:46+0800: GTP Engine starting...
+2026-05-29 15:26:46+0800: KataGo v1.16.4
+2026-05-29 15:26:46+0800: Using Japanese rules initially, unless GTP/GUI overrides this
+2026-05-29 15:26:46+0800: Using 8 CPU thread(s) for search
+2026-05-29 15:26:46+0800: nnRandSeed0 = 10449686516072036830
+2026-05-29 15:26:46+0800: After dedups: nnModelFile0 = D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz useFP16 auto useNHWC auto
+2026-05-29 15:26:46+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 0: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 0: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 4: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 4: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 5: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 5: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 6: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 6: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 3: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 3: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 7: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 1: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 1: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 7: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 2: Model version 15
+2026-05-29 15:26:47+0800: Eigen (CPU) backend thread 2: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:48+0800: Loaded neural net with nnXLen 19 nnYLen 19
+2026-05-29 15:26:48+0800: nnRandSeed0 = 8384503857462142072
+2026-05-29 15:26:48+0800: After dedups: nnModelFile0 = D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz useFP16 auto useNHWC auto
+2026-05-29 15:26:48+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 0: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 0: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 1: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 1: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 2: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 2: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 3: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 3: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 4: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 4: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 5: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 5: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 6: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 6: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 7: Model version 15
+2026-05-29 15:26:49+0800: Eigen (CPU) backend thread 7: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Loaded human SL net with nnXLen 19 nnYLen 19
+2026-05-29 15:26:49+0800: Initializing board with boardXSize 19 boardYSize 19
+2026-05-29 15:26:49+0800: Loaded config D:/project/myself/chessboard/tools/katago/gtp_human9d_search_example.cfg
+2026-05-29 15:26:49+0800: Loaded model D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz
+2026-05-29 15:26:49+0800: Loaded human SL model D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz
+2026-05-29 15:26:49+0800: Model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: Human SL model name: b18c384nbt-humanv0
+2026-05-29 15:26:49+0800: GTP ready, beginning main protocol loop
+2026-05-29 15:26:49+0800: Controller: boardsize 19
+2026-05-29 15:26:49+0800: = 
+2026-05-29 15:26:49+0800: Controller: komi 7.5
+2026-05-29 15:26:49+0800: = 
+2026-05-29 15:26:49+0800: Controller: clear_board
+2026-05-29 15:26:49+0800: = 
+2026-05-29 15:26:49+0800: Controller: kata-set-param maxVisits 350
+2026-05-29 15:26:49+0800: = 
+2026-05-29 15:26:49+0800: Controller: play b K10
+2026-05-29 15:26:49+0800: = 
+2026-05-29 15:26:49+0800: Controller: genmove w
+2026-05-29 15:27:37+0800: MoveNum: 1 HASH: 7BC546600F28A10FEF906A96B1D6386D
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . X1. . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . @ . . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreTERRITORYtaxSEKIsui0komi7.5
+Time taken: 47.469
+Root visits: 76
+New playouts: 357
+NN rows: 307
+NN batches: 305
+NN avg batch size: 1.00656
+PV: D4 Q16 Q4 D16 R14 O17 Q10 C6
+Tree:
+: T -11.57c W  -8.04c S  -3.48c ( -0.1 L  -0.0) N      76  --  D4 Q16 Q4 D16 R14 O17 Q10
+---White(^)---
+D4  : T  12.73c W  13.52c S  -0.77c ( +1.5 L  +1.1) LCB -480.97c P 17.56% WF   1.0 PSV      11 N     221  --  D4 Q16 Q4 D16 R14 O17 Q10 C6
+H10 : T  20.85c W  18.42c S   2.55c ( +3.1 L  +2.4) LCB   -2.58c P  0.48% WF  13.2 PSV       1 N      12  --  H10 D10
+C4  : T   6.18c W   6.83c S  -0.62c ( +1.5 L  +1.2) LCB -209.36c P  1.36% WF   2.1 PSV       0 N      17  --  C4 E4 Q4 D6
+D5  : T  11.41c W  11.82c S  -0.35c ( +1.6 L  +0.9) LCB  -11.65c P  0.40% WF   8.6 PSV       0 N       8  --  D5 Q16
+D10 : T   8.52c W   8.93c S  -0.28c ( +1.6 L  +1.1) LCB -210.64c P  0.35% WF   2.1 PSV       0 N       4  --  D10 Q16
+C5  : T   5.76c W   6.62c S  -0.74c ( +1.4 L  +1.0) LCB -496.05c P  0.34% WF   1.0 PSV       0 N       4  --  C5 Q16
+C3  : T  -0.21c W   1.27c S  -1.41c ( +1.1 L  +0.8) LCB -501.87c P  0.39% WF   1.0 PSV       0 N       3  --  C3 D4
+J10 : T  -9.97c W  -5.38c S  -4.57c ( -0.6 L  -0.6) LCB -516.57c P  0.70% WF   1.0 PSV       0 N       6  --  J10 J9 H9
+D6  : T -13.90c W -10.01c S  -3.90c ( -0.1 L  +0.2) LCB -513.90c P  0.15% WF   1.0 PSV       0 N       1  --  D6
+E5  : T -19.87c W -13.83c S  -6.04c ( -1.1 L  -0.7) LCB -519.87c P  0.17% WF   1.0 PSV       0 N       1  --  E5
+
+2026-05-29 15:27:37+0800: = D4

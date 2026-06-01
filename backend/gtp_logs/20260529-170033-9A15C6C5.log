@@ -1,0 +1,272 @@
+2026-05-29 17:00:33+0800: Running with following config:
+allowResignation = true
+analysisIgnorePreRootHistory = false
+chosenMovePrune = 0
+chosenMoveSubtract = 0
+chosenMoveTemperature = 0.25
+chosenMoveTemperatureEarly = 0.70
+chosenMoveTemperatureHalflife = 30
+chosenMoveTemperatureOnlyBelowProb = 1.0
+delayMoveMax = 10.0
+delayMoveScale = 2.0
+dynamicScoreUtilityFactor = 0.5
+humanSLChosenMoveIgnorePass = true
+humanSLChosenMovePiklLambda = 0.08
+humanSLChosenMoveProp = 1.0
+humanSLCpuctExploration = 0.50
+humanSLCpuctPermanent = 2.0
+humanSLOppExploreProbWeightful = 0.0
+humanSLOppExploreProbWeightless = 0.0
+humanSLPlaExploreProbWeightful = 0.0
+humanSLPlaExploreProbWeightless = 0.0
+humanSLProfile = preaz_9d
+humanSLRootExploreProbWeightful = 0.0
+humanSLRootExploreProbWeightless = 0.8
+ignorePreRootHistory = false
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxVisits = 400
+nnCacheSizePowerOfTwo = 20
+nnMutexPoolSizePowerOfTwo = 14
+numSearchThreads = 8
+resignConsecTurns = 10
+resignMinMovesPerBoardArea = 0.40
+resignMinScoreDifference = 20
+resignThreshold = -0.98
+rootNumSymmetriesToSample = 2
+rules = japanese
+staticScoreUtilityFactor = 0.5
+subtreeValueBiasFactor = 0.0
+useLcbForSelection = false
+useNoisePruning = false
+useUncertainty = false
+winLossUtilityFactor = 1.0
+
+2026-05-29 17:00:33+0800: GTP Engine starting...
+2026-05-29 17:00:33+0800: KataGo v1.16.4
+2026-05-29 17:00:33+0800: Using Japanese rules initially, unless GTP/GUI overrides this
+2026-05-29 17:00:33+0800: Using 8 CPU thread(s) for search
+2026-05-29 17:00:33+0800: nnRandSeed0 = 9713223727020145684
+2026-05-29 17:00:33+0800: After dedups: nnModelFile0 = D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz useFP16 auto useNHWC auto
+2026-05-29 17:00:33+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 2: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 2: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 1: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 1: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 5: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 5: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 3: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 3: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 6: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 6: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 4: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 4: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 7: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 7: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 0: Model version 15
+2026-05-29 17:00:34+0800: Eigen (CPU) backend thread 0: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:34+0800: Loaded neural net with nnXLen 19 nnYLen 19
+2026-05-29 17:00:34+0800: nnRandSeed0 = 8838353697662418517
+2026-05-29 17:00:34+0800: After dedups: nnModelFile0 = D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz useFP16 auto useNHWC auto
+2026-05-29 17:00:34+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 0: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 0: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 1: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 1: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 2: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 2: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 3: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 3: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 6: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 6: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 7: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 7: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 4: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 4: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 5: Model version 15
+2026-05-29 17:00:35+0800: Eigen (CPU) backend thread 5: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:36+0800: Loaded human SL net with nnXLen 19 nnYLen 19
+2026-05-29 17:00:36+0800: Initializing board with boardXSize 19 boardYSize 19
+2026-05-29 17:00:36+0800: Loaded config D:/project/myself/chessboard/tools/katago/gtp_human9d_search_example.cfg
+2026-05-29 17:00:36+0800: Loaded model D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz
+2026-05-29 17:00:36+0800: Loaded human SL model D:/project/myself/chessboard/tools/katago/b18c384nbt-humanv0.bin.gz
+2026-05-29 17:00:36+0800: Model name: b18c384nbt-humanv0
+2026-05-29 17:00:36+0800: Human SL model name: b18c384nbt-humanv0
+2026-05-29 17:00:36+0800: GTP ready, beginning main protocol loop
+2026-05-29 17:00:36+0800: Controller: boardsize 19
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: komi 7.5
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: clear_board
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: kata-set-param maxVisits 111
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: kata-set-param maxTime 2.00
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play b J13
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play w K11
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play b L13
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play w K10
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play b J10
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play w J11
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play b F12
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play w H10
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play b E14
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play w H11
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play b K12
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play w K9
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: play b G6
+2026-05-29 17:00:36+0800: = 
+2026-05-29 17:00:36+0800: Controller: genmove w
+2026-05-29 17:00:49+0800: MoveNum: 13 HASH: 4D15708CF3E8CCE7A0DC6E0067F425C9
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . . . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . X . . . . . . . . . . . . . .
+13 . . . . . . . . X . X . . . . . . . .
+12 . . . . . X . . . X1. . . . . . . . .
+11 . . . . . . . O O O . . . . . . . . .
+10 . . . . . . . O X O . . . . . . . . .
+ 9 . . . . . . . . . O2. . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . X3. . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . @ . . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreTERRITORYtaxSEKIsui0komi7.5
+Time taken: 12.875
+Root visits: 2
+New playouts: 7
+NN rows: 23
+NN batches: 22
+NN avg batch size: 1.04545
+PV: D4
+Tree:
+: T -46.81c W -27.82c S -20.37c (-28.3 L -27.4) N       2  --  D4
+---White(^)---
+K8  : T -75.04c W -42.45c S -32.59c (-47.0 L -46.2) LCB -575.04c P  6.60% WF   1.0 PSV       0 N       1  --  K8
+D4  : T -41.39c W -28.51c S -12.88c (-15.7 L -14.9) LCB -2000.00c P  1.38% WF   0.0 PSV       1 N       1  --  D4
+J9  : T -72.78c W -43.97c S -28.81c (-38.0 L -37.6) LCB -2000.00c P 44.37% WF   0.0 PSV       1 N       1  --  J9
+H8  : T -54.78c W -28.65c S -26.12c (-36.4 L -35.8) LCB -2000.00c P  1.86% WF   0.0 PSV       0 N       1  --  H8
+J8  : T -58.74c W -33.13c S -25.61c (-34.6 L -33.9) LCB -2000.00c P  2.92% WF   0.0 PSV       0 N       1  --  J8
+H9  : T -76.32c W -43.54c S -32.78c (-47.5 L -46.8) LCB -2000.00c P  7.21% WF   0.0 PSV       0 N       1  --  H9
+
+2026-05-29 17:00:49+0800: = D4
+2026-05-29 17:00:56+0800: Controller: boardsize 19
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: komi 7.5
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: clear_board
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: kata-set-param maxVisits 111
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: kata-set-param maxTime 2.00
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b J13
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play w K11
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b L13
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play w K10
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b J10
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play w J11
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b F12
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play w H10
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b E14
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play w H11
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b K12
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play w K9
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b G6
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play w D4
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: play b K13
+2026-05-29 17:00:56+0800: = 
+2026-05-29 17:00:56+0800: Controller: genmove w
+2026-05-29 17:01:10+0800: MoveNum: 15 HASH: FA4A2C19F9C0E6214FA292D2DD8ED695
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . . . . . . . . . . . . . @ . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . X . . . . . . . . . . . . . .
+13 . . . . . . . . X X3X . . . . . . . .
+12 . . . . . X . . . X . . . . . . . . .
+11 . . . . . . . O O O . . . . . . . . .
+10 . . . . . . . O X O . . . . . . . . .
+ 9 . . . . . . . . . O . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . X1. . . . . . . . . . . .
+ 5 . . . . . . . . . . . . . . . . . . .
+ 4 . . . O2. . . . . . . . . . . . . . .
+ 3 . . . . . . . . . . . . . . . . . . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreTERRITORYtaxSEKIsui0komi7.5
+Time taken: 13.953
+Root visits: 1
+New playouts: 3
+NN rows: 19
+NN batches: 14
+NN avg batch size: 1.35714
+PV: H13
+Tree:
+: T  65.46c W  42.00c S  23.46c (+52.2 L +52.5) N       1  --  H13
+---White(^)---
+H13 : T  13.82c W  20.94c S  -7.13c (+15.6 L +14.8) LCB -2000.00c P  3.90% WF   0.0 PSV       1 N       1  --  H13
+J9  : T -13.00c W   3.89c S -16.89c ( +3.9 L  +3.9) LCB -2000.00c P 19.01% WF   0.0 PSV       0 N       1  --  J9
+
+2026-05-29 17:01:10+0800: = Q16
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 7 rows 6 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 3 rows 3 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 4 rows 3 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 3 rows 3 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 6 rows 5 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 7 rows 6 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 5 rows 5 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 7 rows 5 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 5 rows 5 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 4 rows 4 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 3 rows 3 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 5 rows 5 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 5 rows 5 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 3 rows 3 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 2 rows 2 batches
+2026-05-29 17:05:00+0800: GPU -1 finishing, processed 5 rows 4 batches
+2026-05-29 17:05:00+0800: All cleaned up, quitting
