@@ -1,2 +1,11 @@
 # Local Netlify folder
 .netlify
+
+# Build artifacts
+backend/target/
+frontend/dist/
+frontend/node_modules/
+
+# Runtime logs
+backend/gtp_logs/
+gtp_logs/

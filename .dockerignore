@@ -1,0 +1,11 @@
+.git
+.gitignore
+.netlify
+
+tools/
+gtp_logs/
+backend/gtp_logs/
+
+frontend/node_modules/
+frontend/dist/
+backend/target/
